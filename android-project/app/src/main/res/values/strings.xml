@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Remote Control</string>
+    <string name="permission_required">Permissions Required</string>
+    <string name="permission_message">This app needs permissions to work properly</string>
+    <string name="grant_permissions">Grant Permissions</string>
+    <string name="service_running">Remote Control Service Running</string>
+</resources>
